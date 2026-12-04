@@ -1,0 +1,22 @@
+# 编译与仿真输出
+build/
+*.vvp
+*.vcd
+*.fst
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 第三方开源代码
+upstream/
+
+# 编辑器缓存
+.dide/
+.vscode/.history/
+
+# 临时文件
+temp/
+
+# 本地环境配置
+.env

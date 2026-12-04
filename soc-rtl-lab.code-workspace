@@ -1,0 +1,8 @@
+{
+  "folders": [{"path": ".", "name": "SoC RTL Lab"}],
+  "settings": {
+    "files.exclude": {"**/__pycache__": true, "**/*.pyc": true},
+    "search.exclude": {"**/build": true, "**/upstream": true},
+    "terminal.integrated.cwd": "${workspaceFolder}"
+  }
+}
