@@ -30,7 +30,7 @@ module tb_router;
         input [255:0] label;
         begin
             #1;
-            if (!condition) $fatal(1,"[FAIL] router %0s",label);
+            if (condition !== 1'b1) $fatal(1,"[FAIL] router %0s",label);
             checks = checks + 1;
         end
     endtask
